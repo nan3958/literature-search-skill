@@ -48,8 +48,8 @@ description: 文献反查——根据中文摘要片段反查原始英文文献�
 
 按优先级依次查询：
 
-1. **通用搜索**（Google/Bing 等）——找候选题名和 DOI
-2. **Crossref API** ——核验题录
+1. **通用搜索 + site: 定向出版社**——用 `site:springer.com` / `site:sciencedirect.com` 等语法，直接在目标出版社域名内搜，不做全网大海捞针。出版社清单详见 `SOP.md` 第 3.2 节
+2. **Crossref API** ——核验题录、DOI
 3. **OpenAlex API** ——宽召回
 4. **Semantic Scholar API** ——引用和相似论文
 5. **出版社 landing page** ——核对摘要正文
